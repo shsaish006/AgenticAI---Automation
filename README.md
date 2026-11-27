@@ -1,4 +1,4 @@
-# 🎬 YouTube Agent Automation
+# YouTube Agent Automation
 
 > **Autonomous AI Video Intelligence, Content Synthesis, and Media Production Platform**  
 > *Transform any YouTube video or topic prompt into transcripts, strategic breakdowns, scripts, SEO metadata, AI thumbnails, and rendered 1080p MP4 videos & 9:16 Shorts—completely from your terminal.*
@@ -6,12 +6,12 @@
 [![Python Version](https://img.shields.io/badge/Python-3.11%20%7C%203.12%20%7C%203.13%20%7C%203.14-blue.svg)](https://python.org)
 [![CLI](https://img.shields.io/badge/CLI-Typer%20%2B%20Rich-purple.svg)](https://typer.tiangolo.com/)
 [![FFmpeg](https://img.shields.io/badge/Media-FFmpeg%20%2B%20yt--dlp-green.svg)](https://ffmpeg.org)
-[![AI Orchestration](https://img.shields.io/badge/Agent-Autonomous%20Tool--Calling-orange.svg)](#how-the-agentic-loop-works)
+[![AI Orchestration](https://img.shields.io/badge/Agent-Autonomous%20Tool--Calling-orange.svg)](#the-autonomous-tool-calling-agent-loop)
 [![License](https://img.shields.io/badge/License-MIT-brightgreen.svg)](LICENSE)
 
 ---
 
-## 📌 What Is This Platform For?
+## Platform Overview
 
 Creating, analyzing, and repurposing video content is notoriously slow:
 - **Watching and taking notes** on 30-to-60-minute technical videos or podcasts takes hours.
@@ -20,7 +20,7 @@ Creating, analyzing, and repurposing video content is notoriously slow:
 - **Producing faceless video explainers** requires writing scripts, recording voiceovers, designing slides, syncing audio, and rendering MP4s with complex video editors.
 - **Designing high-CTR thumbnails and writing SEO metadata** requires switching between multiple paid SaaS tools.
 
-### 💡 The Solution: `youtube-agent`
+### Purpose and Core Value: `youtube-agent`
 `youtube-agent` is an all-in-one, local-first **Python Agentic CLI Platform** that automates the entire video lifecycle through autonomous tool-calling AI agents and an interactive terminal studio:
 
 1. **Interactive Terminal Studio (`youtube-agent studio`)**: Paste any YouTube link to immediately extract metadata, display full timestamped transcripts, view key takeaways, and access a 6-option interactive control menu directly in your shell.
@@ -31,7 +31,7 @@ Creating, analyzing, and repurposing video content is notoriously slow:
 
 ---
 
-## 🏗️ Architecture & How It Works
+## Architecture & System Design
 
 ```
 youtube-agent/
@@ -48,7 +48,7 @@ youtube-agent/
 └── tests/               # 27 comprehensive unit, service, orchestrator & CLI tests
 ```
 
-### 🧠 The Autonomous Tool-Calling Agent Loop
+### The Autonomous Tool-Calling Agent Loop
 
 ```mermaid
 sequenceDiagram
@@ -84,7 +84,7 @@ sequenceDiagram
 
 ---
 
-## ⚡ Quickstart & Installation
+## Quickstart & Installation
 
 ### 1. Prerequisites
 - **Python**: 3.11, 3.12, 3.13, or 3.14
@@ -152,7 +152,7 @@ youtube-agent doctor
 
 ---
 
-## 🚀 Complete CLI Command Reference
+## CLI Command Reference
 
 ### 1. Interactive Studio & Transcriber (`studio` / `transcribe`)
 The fastest way to inspect and control any YouTube video from your terminal:
@@ -279,7 +279,7 @@ youtube-agent inspect how-ai-agents-use-tools-in-python
 
 ---
 
-## 📋 Command Matrix Summary
+## Command Matrix Summary
 
 | Command | Purpose | Key Flags | Default Output |
 |---|---|---|---|
@@ -296,7 +296,7 @@ youtube-agent inspect how-ai-agents-use-tools-in-python
 
 ---
 
-## 🛠️ Testing & Code Quality
+## Testing & Code Quality
 
 The codebase includes an exhaustive test suite covering all services, SQLite storage, CLI commands, and orchestrator planning loops:
 
@@ -310,7 +310,7 @@ ruff check src tests
 
 ---
 
-## 🔒 Security & Privacy
+## Security & Privacy
 
 - **Zero Secret Leakage**: API keys and environment configurations are read strictly from local `.env` files or system environment variables.
 - **Git Protection**: `.gitignore` strictly excludes `.env`, virtual environments (`.venv/`), local project outputs (`outputs/`), and SQLite databases (`*.db`).
